@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đà Lạt 3 Ngày 2 Đêm — Tổng Hợp Homestay Cho Tụi Mình</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Misty ambient background accents -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="mist mist-1"></div>
+    <div class="mist mist-2"></div>
+    <svg class="pine-silhouette" viewBox="0 0 1440 160" preserveAspectRatio="none">
+      <path d="M0,160 L0,120 L25,90 L42,115 L60,72 L82,112 L105,85 L125,120 L155,62 L180,115 L210,88 L235,125 L265,55 L292,118 L325,92 L355,125 L390,68 L415,112 L445,84 L475,122 L510,50 L542,118 L575,90 L610,126 L645,65 L675,115 L710,82 L742,122 L780,58 L812,118 L850,86 L885,125 L920,62 L955,118 L990,90 L1025,125 L1060,52 L1092,115 L1125,84 L1160,122 L1195,68 L1230,118 L1265,86 L1300,124 L1335,60 L1370,116 L1405,85 L1440,120 L1440,160 Z" fill="currentColor"></path>
+    </svg>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">🌲</span>
+        <div>
+          <span class="brand-title">Đà Lạt 3N2Đ</span>
+          <span class="brand-sub">Homestay Collection</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#homestays" class="nav-link active">Các căn Homestay</a>
+        <a href="#trip-planner" class="nav-link">Lịch trình &amp; Chi phí 3N2Đ</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="btn-filter-fav" class="pill-btn" type="button" title="Xem các căn đã thả tim">
+          <span>❤️ Đã lưu</span>
+          <span id="fav-count" class="count-badge">0</span>
+        </button>
+        <button id="btn-open-compare" class="pill-btn pill-btn-accent" type="button" title="So sánh các căn đã chọn">
+          <span>⚖️ So sánh</span>
+          <span id="compare-count" class="count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span class="dot"></span>
+            <span>Chuyến đi 3 Ngày 2 Đêm · Thành phố sương mù</span>
+          </div>
+          <h1>Chọn một căn home thật chill giữa rừng thông Đà Lạt</h1>
+          <p class="hero-desc">
+            Tổng hợp toàn bộ hình ảnh, video tour và thông tin chi tiết từ các thư mục homestay của tụi mình.
+            Dễ dàng so sánh giá cho <strong>2 đêm</strong>, xem góc BBQ – lửa trại – máy chiếu và lên lịch trình cùng nhau.
+          </p>
+
+          <div class="hero-stats" id="hero-stats">
+            <div class="stat-item">
+              <strong id="stat-homes">8</strong>
+              <span>Căn homestay</span>
+            </div>
+            <div class="stat-item">
+              <strong id="stat-photos">339</strong>
+              <span>Hình ảnh thực tế</span>
+            </div>
+            <div class="stat-item">
+              <strong id="stat-videos">3</strong>
+              <span>Video quay thực tế</span>
+            </div>
+            <div class="stat-item">
+              <strong id="stat-price-range">1.1tr – 2.5tr</strong>
+              <span>Giá / đêm</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip Estimator Card -->
+        <aside class="trip-card" aria-label="Ước tính chuyến đi 3 ngày 2 đêm">
+          <div class="trip-card-head">
+            <span class="trip-tag">🗓️ Dự trù nhóm mình</span>
+            <h2>Tính nhanh chi phí lưu trú</h2>
+            <p>Điều chỉnh số người để xem ngay tiền phòng mỗi bạn cho cả chuyến.</p>
+          </div>
+
+          <div class="trip-controls">
+            <div class="control-row">
+              <label for="input-nights">Số đêm lưu trú</label>
+              <div class="stepper">
+                <button type="button" class="step-btn" data-target="nights" data-delta="-1" aria-label="Giảm số đêm">−</button>
+                <span id="display-nights" class="step-val">2 đêm</span>
+                <button type="button" class="step-btn" data-target="nights" data-delta="1" aria-label="Tăng số đêm">+</button>
+              </div>
+            </div>
+
+            <div class="control-row">
+              <label for="input-guests">Số thành viên</label>
+              <div class="stepper">
+                <button type="button" class="step-btn" data-target="guests" data-delta="-1" aria-label="Giảm số người">−</button>
+                <span id="display-guests" class="step-val">6 người</span>
+                <button type="button" class="step-btn" data-target="guests" data-delta="1" aria-label="Tăng số người">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="trip-summary-box">
+            <div class="summary-line">
+              <span>Tiền nhà trung bình / bạn (<span class="js-nights-label">2 đêm</span>):</span>
+              <strong id="avg-per-person">~567k</strong>
+            </div>
+            <p class="summary-note">
+              ✨ Mẹo: Thả tim ❤️ để lưu căn ưng ý hoặc bấm <strong>So sánh</strong> tối đa 4 căn để cả nhóm cùng chốt!
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Filter & Homestay Grid -->
+    <section id="homestays" class="section-homestays">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Bộ sưu tập homestay</span>
+            <h2>Khám phá từng căn &amp; Thư viện ảnh/video</h2>
+          </div>
+          <div class="sort-wrap">
+            <label for="sort-select">Sắp xếp:</label>
+            <select id="sort-select" class="select-input">
+              <option value="folder">Thứ tự thư mục (Căn 1 → 8)</option>
+              <option value="price-asc">Giá: Thấp → Cao</option>
+              <option value="price-desc">Giá: Cao → Thấp</option>
+              <option value="capacity-desc">Sức chứa: Nhiều → Ít</option>
+              <option value="media-desc">Nhiều ảnh &amp; video nhất</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Search & Filter Chips -->
+        <div class="toolbar">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Tìm tên căn, tên đường, phường, tiện nghi (BBQ, máy chiếu, rừng thông, hồ cá Koi...)"
+              autocomplete="off"
+            />
+            <button id="clear-search" class="clear-btn hidden" type="button" aria-label="Xóa tìm kiếm">✕</button>
+          </div>
+
+          <div class="filter-chips" id="filter-chips" role="group" aria-label="Bộ lọc tiện nghi">
+            <button type="button" class="chip active" data-filter="all">Tất cả</button>
+            <button type="button" class="chip" data-filter="video">🎬 Có Video Tour</button>
+            <button type="button" class="chip" data-filter="fire">🔥 BBQ &amp; Lửa trại</button>
+            <button type="button" class="chip" data-filter="projector">📽️ Máy chiếu</button>
+            <button type="button" class="chip" data-filter="pine">🌲 View thông / Săn mây</button>
+            <button type="button" class="chip" data-filter="car">🚗 Ô tô tới tận nơi</button>
+            <button type="button" class="chip" data-filter="beds3plus">🛏️ 3–4 Phòng ngủ</button>
+            <button type="button" class="chip" data-filter="fav">❤️ Đã lưu</button>
+          </div>
+        </div>
+
+        <div id="results-meta" class="results-meta"></div>
+
+        <!-- Cards Grid -->
+        <div id="homestay-grid" class="homestay-grid"></div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="empty-state hidden">
+          <div class="empty-icon">🌫️</div>
+          <h3>Không tìm thấy căn nào khớp bộ lọc</h3>
+          <p>Thử bỏ bớt từ khóa hoặc chuyển về "Tất cả" để xem lại toàn bộ 8 căn nhé.</p>
+          <button id="reset-filters-btn" type="button" class="btn btn-primary">Xem tất cả homestay</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3N2Đ Trip Itinerary & Budget Section -->
+    <section id="trip-planner" class="section-planner">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Gợi ý cho chuyến đi của tụi mình</span>
+            <h2>Kế hoạch Đà Lạt 3 Ngày 2 Đêm &amp; Dự trù ngân sách</h2>
+          </div>
+        </div>
+
+        <div class="planner-layout">
+          <!-- Itinerary Cards -->
+          <div class="itinerary-days">
+            <article class="day-card">
+              <div class="day-badge">Ngày 1</div>
+              <h3>Lên phố sương mù · Nhận home · Tiệc BBQ tối</h3>
+              <ul class="checklist" data-day="day1">
+                <li>
+                  <label><input type="checkbox" data-task="d1-1" /> <span>Di chuyển lên Đà Lạt, gửi đồ hoặc ăn trưa nhẹ (bánh ướt lòng gà / nem nướng).</span></label>
+                </li>
+                <li>
+                  <label><input type="checkbox" data-task="d1-2" /> <span>14:00 Check-in homestay, nhận phòng, chụp ảnh sống ảo sân vườn.</span></label>
+                </li>
+                <li>
+                  <label><input type="checkbox" data-task="d1-3" /> <span>Chiều ghé quán café view thông hoặc dạo Hồ Xuân Hương đón hoàng hôn.</span></label>
+                </li>
+                <li>
+                  <label><input type="checkbox" data-task="d1-4" /> <span>Tối đi chợ mua đồ nướng BBQ, quây quần đốt lửa trại &amp; bật máy chiếu xem phim tại home.</span></label>
+                </li>
+              </ul>
+            </article>
+
+            <article class="day-card">
+              <div class="day-badge">Ngày 2</div>
+              <h3>Săn mây bình minh · Khám phá ngoại ô · Lẩu ấm đêm lạnh</h3>
+              <ul class="checklist" data-day="day2">
+                <li>
+                  <label><input type="checkbox" data-task="d2-1" /> <span>05:30 Dậy sớm săn mây &amp; đón sương sớm ngay tại đồi thông hoặc đồi chè Cầu Đất / Trại Mát.</span></label>
+                </li>
+                <li>
+                  <label><input type="checkbox" data-task="d2-2" /> <span>Ăn sáng nóng hổi (bánh mì xíu mại / phở / bún bò), ghé café vườn chill.</span></label>
+                </li>
+                <li>
+                  <label><input type="checkbox" data-task="d2-3" /> <span>Chiều vi vu Hồ Tuyền Lâm, Thác Datanla hoặc các tiệm café ven suối.</span></label>
+                </li>
+                <li>
+                  <label><input type="checkbox" data-task="d2-4" /> <span>Tối ăn lẩu gà lá é / lẩu bò Ba Toa, dạo Chợ Đêm Đà Lạt uống sữa đậu nành nóng.</span></label>
+                </li>
+              </ul>
+            </article>
+
+            <article class="day-card">
+              <div class="day-badge">Ngày 3</div>
+              <h3>Sáng chậm rãi giữa vườn · Chợ Đà Lạt · Tạm biệt</h3>
+              <ul class="checklist" data-day="day3">
+                <li>
+                  <label><input type="checkbox" data-task="d3-1" /> <span>Sáng pha trà/cà phê tại sân vườn homestay, tận hưởng không khí se lạnh lần cuối.</span></label>
+                </li>
+                <li>
+                  <label><input type="checkbox" data-task="d3-2" /> <span>Thu dọn hành lý, check-out trước 12:00 trưa.</span></label>
+                </li>
+                <li>
+                  <label><input type="checkbox" data-task="d3-3" /> <span>Ghé Chợ Đà Lạt mua dâu tây, hồng treo gió, atiso, mứt làm quà.</span></label>
+                </li>
+                <li>
+                  <label><input type="checkbox" data-task="d3-4" /> <span>Ăn trưa nhẹ rồi lên xe về, khép lại chuyến đi 3N2Đ thật đẹp.</span></label>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Interactive Budget Calculator -->
+          <aside class="budget-panel">
+            <h3>🧮 Bảng dự trù chi phí 3N2Đ / người</h3>
+            <p class="budget-sub">Chọn căn homestay tụi mình đang ngắm để ước tính tổng chi phí cả chuyến:</p>
+
+            <div class="budget-field">
+              <label for="budget-homestay-select">Chọn căn homestay:</label>
+              <select id="budget-homestay-select" class="select-input full-width"></select>
+            </div>
+
+            <div class="budget-field">
+              <label for="budget-transport">Xe di chuyển khứ hồi + thuê xe máy (/người):</label>
+              <input id="budget-transport" type="number" class="text-input" value="700000" step="50000" min="0" />
+            </div>
+
+            <div class="budget-field">
+              <label for="budget-food">Ăn uống + BBQ + Café 3 ngày (/người):</label>
+              <input id="budget-food" type="number" class="text-input" value="1100000" step="50000" min="0" />
+            </div>
+
+            <div class="budget-field">
+              <label for="budget-extra">Vé tham quan &amp; phát sinh (/người):</label>
+              <input id="budget-extra" type="number" class="text-input" value="300000" step="50000" min="0" />
+            </div>
+
+            <div class="budget-breakdown">
+              <div class="bd-row">
+                <span>Tiền homestay (<span class="js-nights-label">2 đêm</span> / <span class="js-guests-label">6 người</span>)</span>
+                <strong id="bd-stay">—</strong>
+              </div>
+              <div class="bd-row">
+                <span>Di chuyển &amp; đi lại</span>
+                <strong id="bd-transport">—</strong>
+              </div>
+              <div class="bd-row">
+                <span>Ăn uống, BBQ &amp; Café</span>
+                <strong id="bd-food">—</strong>
+              </div>
+              <div class="bd-row">
+                <span>Vé &amp; phát sinh</span>
+                <strong id="bd-extra">—</strong>
+              </div>
+              <div class="bd-total">
+                <span>Tổng dự kiến / người</span>
+                <strong id="bd-total">—</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>🌲 <strong>Đà Lạt 3N2Đ Homestay Lookbook</strong> · Dữ liệu đọc từ các thư mục <code>căn 1</code> – <code>căn 8</code>.</p>
+      <p class="footer-tip">Nếu bạn thêm ảnh/video hoặc thêm thư mục mới (vd: <code>căn 9</code>), chỉ cần chạy lại <code>build-data.ps1</code> để cập nhật trang web.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Compare Tray -->
+  <div id="compare-tray" class="compare-tray hidden" aria-live="polite">
+    <div class="tray-info">
+      <strong>⚖️ Đang chọn so sánh (<span id="tray-count">0</span>/4):</strong>
+      <span id="tray-names"></span>
+    </div>
+    <div class="tray-actions">
+      <button id="tray-clear" type="button" class="btn btn-ghost btn-sm">Bỏ chọn</button>
+      <button id="tray-open" type="button" class="btn btn-primary btn-sm">Xem bảng so sánh</button>
+    </div>
+  </div>
+
+  <!-- Homestay Detail Modal -->
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close="detail"></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" data-close="detail" aria-label="Đóng chi tiết">✕</button>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div id="compare-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+    <div class="modal-backdrop" data-close="compare"></div>
+    <div class="modal-dialog modal-dialog-wide">
+      <button class="modal-close" type="button" data-close="compare" aria-label="Đóng so sánh">✕</button>
+      <div class="modal-body">
+        <div class="compare-header">
+          <span class="section-eyebrow">Đặt lên bàn cân</span>
+          <h2 id="compare-modal-title">So sánh các căn Homestay</h2>
+        </div>
+        <div id="compare-table-wrap" class="compare-table-wrap"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Photo Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Trình xem ảnh toàn màn hình">
+    <button id="lb-close" class="lb-close" type="button" aria-label="Đóng ảnh">✕</button>
+    <div class="lb-topbar">
+      <span id="lb-title" class="lb-title"></span>
+      <span id="lb-counter" class="lb-counter">1 / 1</span>
+    </div>
+    <div class="lb-stage">
+      <button id="lb-prev" class="lb-nav lb-prev" type="button" aria-label="Ảnh trước">‹</button>
+      <img id="lb-img" src="" alt="" />
+      <button id="lb-next" class="lb-nav lb-next" type="button" aria-label="Ảnh sau">›</button>
+    </div>
+    <div id="lb-thumbs" class="lb-thumbs"></div>
+  </div>
+
+  <script src="homestays-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
