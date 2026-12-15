@@ -7,16 +7,155 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles-tet-redesign.css" />
 </head>
 <body>
-  <!-- Misty ambient background accents -->
+  <!-- Misty & Tết Đà Lạt ambient background accents -->
   <div class="ambient-bg" aria-hidden="true">
+    <div class="tet-pattern"></div>
     <div class="mist mist-1"></div>
     <div class="mist mist-2"></div>
+    <div class="mist mist-tet"></div>
+
+    <!-- Floating Đà Lạt Mai Anh Đào & Hoa Mai petals -->
+    <div class="tet-petals">
+      <span class="petal p1"></span>
+      <span class="petal p2 petal-gold"></span>
+      <span class="petal p3"></span>
+      <span class="petal p4 petal-gold"></span>
+      <span class="petal p5"></span>
+      <span class="petal p6 petal-gold"></span>
+      <span class="petal p7"></span>
+      <span class="petal p8 petal-gold"></span>
+      <span class="petal p9"></span>
+      <span class="petal p10 petal-gold"></span>
+    </div>
+
     <svg class="pine-silhouette" viewBox="0 0 1440 160" preserveAspectRatio="none">
       <path d="M0,160 L0,120 L25,90 L42,115 L60,72 L82,112 L105,85 L125,120 L155,62 L180,115 L210,88 L235,125 L265,55 L292,118 L325,92 L355,125 L390,68 L415,112 L445,84 L475,122 L510,50 L542,118 L575,90 L610,126 L645,65 L675,115 L710,82 L742,122 L780,58 L812,118 L850,86 L885,125 L920,62 L955,118 L990,90 L1025,125 L1060,52 L1092,115 L1125,84 L1160,122 L1195,68 L1230,118 L1265,86 L1300,124 L1335,60 L1370,116 L1405,85 L1440,120 L1440,160 Z" fill="currentColor"></path>
     </svg>
+  </div>
+
+  <!-- Hanging Tết Garlands (Lì Xì, Đèn Lồng, Cành Hoa Đào / Mai) -->
+  <div class="tet-garlands" aria-hidden="true">
+    <!-- Left Corner Branch & Hanging Elements -->
+    <div class="garland-cluster garland-left">
+      <svg class="tet-branch" viewBox="0 0 260 150" fill="none">
+        <path d="M-10,18 C48,22 92,48 148,44 C188,41 215,24 246,18" stroke="#5b3421" stroke-width="5" stroke-linecap="round" />
+        <path d="M72,33 C98,58 122,74 152,88" stroke="#5b3421" stroke-width="3.2" stroke-linecap="round" />
+        <path d="M148,44 C172,62 194,76 218,74" stroke="#5b3421" stroke-width="2.5" stroke-linecap="round" />
+        <!-- Mai Anh Đào blossoms -->
+        <g transform="translate(52 24)">
+          <circle cx="0" cy="-7" r="6" fill="#f7a8b8"/><circle cx="7" cy="-2" r="6" fill="#f9bbc7"/><circle cx="4" cy="6" r="6" fill="#f7a8b8"/><circle cx="-4" cy="6" r="6" fill="#f9bbc7"/><circle cx="-7" cy="-2" r="6" fill="#f7a8b8"/><circle cx="0" cy="0" r="3.2" fill="#f6c445"/>
+        </g>
+        <g transform="translate(115 48) scale(0.9)">
+          <circle cx="0" cy="-7" r="6" fill="#f9bbc7"/><circle cx="7" cy="-2" r="6" fill="#f7a8b8"/><circle cx="4" cy="6" r="6" fill="#f9bbc7"/><circle cx="-4" cy="6" r="6" fill="#f7a8b8"/><circle cx="-7" cy="-2" r="6" fill="#f9bbc7"/><circle cx="0" cy="0" r="3.2" fill="#f6c445"/>
+        </g>
+        <g transform="translate(182 36) scale(0.82)">
+          <circle cx="0" cy="-7" r="6" fill="#f7a8b8"/><circle cx="7" cy="-2" r="6" fill="#f9bbc7"/><circle cx="4" cy="6" r="6" fill="#f7a8b8"/><circle cx="-4" cy="6" r="6" fill="#f9bbc7"/><circle cx="-7" cy="-2" r="6" fill="#f7a8b8"/><circle cx="0" cy="0" r="3.2" fill="#f6c445"/>
+        </g>
+        <g transform="translate(150 86) scale(0.75)">
+          <circle cx="0" cy="-7" r="6" fill="#f5c946"/><circle cx="7" cy="-2" r="6" fill="#fbd76b"/><circle cx="4" cy="6" r="6" fill="#f5c946"/><circle cx="-4" cy="6" r="6" fill="#fbd76b"/><circle cx="-7" cy="-2" r="6" fill="#f5c946"/><circle cx="0" cy="0" r="3" fill="#c92a2a"/>
+        </g>
+        <g transform="translate(222 72) scale(0.7)">
+          <circle cx="0" cy="-7" r="6" fill="#f7a8b8"/><circle cx="7" cy="-2" r="6" fill="#f9bbc7"/><circle cx="4" cy="6" r="6" fill="#f7a8b8"/><circle cx="-4" cy="6" r="6" fill="#f9bbc7"/><circle cx="-7" cy="-2" r="6" fill="#f7a8b8"/><circle cx="0" cy="0" r="3" fill="#f6c445"/>
+        </g>
+      </svg>
+
+      <!-- Hanging Strand 1: Red Lì Xì Envelope -->
+      <div class="hang-item hang-1" style="left: 26px; --cord: 74px;">
+        <div class="hang-cord"></div>
+        <div class="hang-knot"></div>
+        <div class="lixi-card">
+          <div class="lixi-flap"></div>
+          <div class="lixi-coin">Lộc</div>
+          <div class="lixi-border"></div>
+        </div>
+        <div class="tassel"></div>
+      </div>
+
+      <!-- Hanging Strand 2: Red Lantern -->
+      <div class="hang-item hang-2" style="left: 96px; --cord: 118px;">
+        <div class="hang-cord"></div>
+        <div class="hang-knot"></div>
+        <div class="lantern">
+          <div class="lantern-cap top"></div>
+          <div class="lantern-body"><span>Tết</span></div>
+          <div class="lantern-cap bottom"></div>
+        </div>
+        <div class="tassel"></div>
+      </div>
+
+      <!-- Hanging Strand 3: Mini Lì Xì -->
+      <div class="hang-item hang-3" style="left: 168px; --cord: 56px;">
+        <div class="hang-cord"></div>
+        <div class="hang-knot"></div>
+        <div class="lixi-card lixi-sm">
+          <div class="lixi-flap"></div>
+          <div class="lixi-coin">Phúc</div>
+          <div class="lixi-border"></div>
+        </div>
+        <div class="tassel tassel-sm"></div>
+      </div>
+    </div>
+
+    <!-- Right Corner Branch & Hanging Elements -->
+    <div class="garland-cluster garland-right">
+      <svg class="tet-branch tet-branch-flip" viewBox="0 0 260 150" fill="none">
+        <path d="M-10,18 C48,22 92,48 148,44 C188,41 215,24 246,18" stroke="#5b3421" stroke-width="5" stroke-linecap="round" />
+        <path d="M72,33 C98,58 122,74 152,88" stroke="#5b3421" stroke-width="3.2" stroke-linecap="round" />
+        <path d="M148,44 C172,62 194,76 218,74" stroke="#5b3421" stroke-width="2.5" stroke-linecap="round" />
+        <!-- Hoa Mai Vàng & Mai Anh Đào -->
+        <g transform="translate(52 24)">
+          <circle cx="0" cy="-7" r="6" fill="#f5c946"/><circle cx="7" cy="-2" r="6" fill="#fbd76b"/><circle cx="4" cy="6" r="6" fill="#f5c946"/><circle cx="-4" cy="6" r="6" fill="#fbd76b"/><circle cx="-7" cy="-2" r="6" fill="#f5c946"/><circle cx="0" cy="0" r="3.2" fill="#c92a2a"/>
+        </g>
+        <g transform="translate(115 48) scale(0.9)">
+          <circle cx="0" cy="-7" r="6" fill="#f7a8b8"/><circle cx="7" cy="-2" r="6" fill="#f9bbc7"/><circle cx="4" cy="6" r="6" fill="#f7a8b8"/><circle cx="-4" cy="6" r="6" fill="#f9bbc7"/><circle cx="-7" cy="-2" r="6" fill="#f7a8b8"/><circle cx="0" cy="0" r="3.2" fill="#f6c445"/>
+        </g>
+        <g transform="translate(182 36) scale(0.82)">
+          <circle cx="0" cy="-7" r="6" fill="#f5c946"/><circle cx="7" cy="-2" r="6" fill="#fbd76b"/><circle cx="4" cy="6" r="6" fill="#f5c946"/><circle cx="-4" cy="6" r="6" fill="#fbd76b"/><circle cx="-7" cy="-2" r="6" fill="#f5c946"/><circle cx="0" cy="0" r="3" fill="#c92a2a"/>
+        </g>
+        <g transform="translate(150 86) scale(0.75)">
+          <circle cx="0" cy="-7" r="6" fill="#f7a8b8"/><circle cx="7" cy="-2" r="6" fill="#f9bbc7"/><circle cx="4" cy="6" r="6" fill="#f7a8b8"/><circle cx="-4" cy="6" r="6" fill="#f9bbc7"/><circle cx="-7" cy="-2" r="6" fill="#f7a8b8"/><circle cx="0" cy="0" r="3" fill="#f6c445"/>
+        </g>
+      </svg>
+
+      <!-- Hanging Strand 4: Red Lì Xì Envelope -->
+      <div class="hang-item hang-2" style="right: 26px; --cord: 82px;">
+        <div class="hang-cord"></div>
+        <div class="hang-knot"></div>
+        <div class="lixi-card">
+          <div class="lixi-flap"></div>
+          <div class="lixi-coin">Thọ</div>
+          <div class="lixi-border"></div>
+        </div>
+        <div class="tassel"></div>
+      </div>
+
+      <!-- Hanging Strand 5: Red Lantern -->
+      <div class="hang-item hang-1" style="right: 98px; --cord: 126px;">
+        <div class="hang-cord"></div>
+        <div class="hang-knot"></div>
+        <div class="lantern">
+          <div class="lantern-cap top"></div>
+          <div class="lantern-body"><span>Xuân</span></div>
+          <div class="lantern-cap bottom"></div>
+        </div>
+        <div class="tassel"></div>
+      </div>
+
+      <!-- Hanging Strand 6: Lucky Coin Charm & Mini Lì Xì -->
+      <div class="hang-item hang-3" style="right: 170px; --cord: 60px;">
+        <div class="hang-cord"></div>
+        <div class="hang-knot"></div>
+        <div class="lixi-card lixi-sm">
+          <div class="lixi-flap"></div>
+          <div class="lixi-coin">An</div>
+          <div class="lixi-border"></div>
+        </div>
+        <div class="tassel tassel-sm"></div>
+      </div>
+    </div>
   </div>
 
   <!-- Top Navigation -->
@@ -55,7 +194,7 @@
         <div class="hero-copy">
           <div class="hero-kicker">
             <span class="dot"></span>
-            <span>Chuyến đi 3 Ngày 2 Đêm · Thành phố sương mù</span>
+            <span>🌸 Du Xuân Đà Lạt 3 Ngày 2 Đêm · Đón Tết phố sương mù</span>
           </div>
           <h1>Chọn một căn home thật chill giữa rừng thông Đà Lạt</h1>
           <p class="hero-desc">
@@ -308,12 +447,71 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>🌲 <strong>Đà Lạt 3N2Đ Homestay Lookbook</strong> · Dữ liệu đọc từ các thư mục <code>căn 1</code> – <code>căn 8</code>.</p>
-      <p class="footer-tip">Nếu bạn thêm ảnh/video hoặc thêm thư mục mới (vd: <code>căn 9</code>), chỉ cần chạy lại <code>build-data.ps1</code> để cập nhật trang web.</p>
+
+
+<footer class="footer">
+  <div class="container footer-inner">
+
+    <div class="footer-top">
+
+      <!-- NỬA TRÁI: THÀNH VIÊN -->
+      <div class="footer-members-section">
+        <h3>🌸 Thành viên của chúng mình 🌸</h3>
+
+        <div class="footer-members">
+          <div class="footer-member">
+            <strong>Vương Thị Bảo Ngọc</strong>
+            <span>🎂 26/08/2005</span>
+          </div>
+
+          <div class="footer-member">
+            <strong>Nguyễn Minh Thương</strong>
+            <span>🎂 29/07/2005</span>
+          </div>
+
+          <div class="footer-member">
+            <strong>Nguyễn Thủy Trúc</strong>
+            <span>🎂 27/09/2005</span>
+          </div>
+
+          <div class="footer-member">
+            <strong>Phan Nguyễn Khôi Nguyên</strong>
+            <span>🎂 04/07/2005</span>
+          </div>
+
+          <div class="footer-member">
+            <strong>Võ Thành An</strong>
+            <span>🎂 01/02/2005</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- NỬA PHẢI: LỜI CHÚC -->
+      <div class="footer-wish-section">
+        <h3>🧧 Vài lời hỏi thăm 🧧</h3>
+
+        <div class="footer-wish-content">
+          <p>
+            Hí! Chào những ng b của toi, 1 năm qua chắc chúng m cũng vật lộn đủ kiểu với cuộc sống r ha, 
+            mệt lắm ko? T trl trc nha... Mệt VLLL. Tạm gác hết đống áp lực kia đi, về đây ròi cta đi chơi thật bùng nổ nhá!! 
+            Lâu lâu mới có bạn Thương đi với ae mình chứ ae mình thì đi quài à kkk. Hẹn gặp các tình iu của toi 😘. Mãi iuuu ❤️
+          </p>
+          <div class="footer-decor">🌸 🏮 🌼</div>
+        </div>
+      </div>
+
     </div>
-  </footer>
+
+    <!-- LỜI CHÚC CHUNG Ở GIỮA PHÍA DƯỚI -->
+    <div class="footer-bottom">
+      <p>
+        🧧 Chúc mọi người một năm mới an khang, thịnh vượng! 🧧
+      </p>
+    </div>
+
+  </div>
+</footer>
+
 
   <!-- Floating Compare Tray -->
   <div id="compare-tray" class="compare-tray hidden" aria-live="polite">
@@ -366,7 +564,7 @@
     <div id="lb-thumbs" class="lb-thumbs"></div>
   </div>
 
-  <script src="homestays-data.js"></script>
-  <script src="app.js"></script>
+  <script src="homestays-data.js?v=tet"></script>
+  <script src="app.js?v=tet"></script>
 </body>
 </html>
